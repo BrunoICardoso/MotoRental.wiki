@@ -1,35 +1,39 @@
+# Home - Documentação do Projeto MotoRental
+
+## Visão Geral
+O MotoRental é uma plataforma avançada de aluguel de motos, projetada com uma abordagem de arquitetura limpa e funcionalidades que permitem aos administradores gerir com eficiência e aos entregadores gerenciar suas locações.
+
 ## Tecnologias Utilizadas
 
-### Back-End
-- **.NET Core**: Plataforma de desenvolvimento versátil para a construção de aplicações web e APIs.
-- **ASP.NET Core**: Framework para construção de aplicações web baseadas em .NET.
+### Plataforma e Frameworks
+- **.NET Core**: Plataforma robusta para construção de aplicações web e APIs.
+- **ASP.NET Core**: Framework para o desenvolvimento de aplicações web ricas e APIs.
 
 ### Autenticação e Segurança
-- **JWT (JSON Web Tokens)**: Utilizado para autenticação e transmissão segura de informações entre partes como um objeto JSON.
-- **BCrypt.Net-Next**: Biblioteca para hash de senhas de forma segura.
+- **JWT (JSON Web Tokens)**: Padrão para autenticação segura e transmissão de informações em formato JSON.
+- **BCrypt.Net-Next**: Biblioteca especializada em hashing de senhas.
 
-### Banco de Dados
-- **Npgsql**: Driver do PostgreSQL para .NET, possibilitando a interação com o banco de dados PostgreSQL.
-- **Dapper**: ORM leve e de alto desempenho que simplifica o acesso a dados em .NET.
-- **FluentMigrator**: Ferramenta para versionamento de banco de dados que permite a definição de migrações em C#.
+### Banco de Dados e Acesso a Dados
+- **Npgsql**: Driver de alta performance para o acesso ao banco de dados PostgreSQL.
+- **Dapper**: Micro-ORM que facilita o acesso e a gestão de banco de dados.
+- **FluentMigrator**: Ferramenta de migração de banco de dados que permite o controle de versão via código C#.
 
-### Mensageria e Logs
-- **RabbitMQ.Client**: Cliente .NET para interação com o servidor de mensagens RabbitMQ.
-- **Serilog**: Sistema de logging configurável com suporte a estruturas de dados complexas e várias saídas.
+### Mensageria e Registro de Eventos
+- **RabbitMQ.Client**: Interface de comunicação com o sistema de mensagens RabbitMQ.
+- **Serilog**: Framework de logging extensivo com suporte a vários formatos e destinos.
 
-### Validações e Documentação
-- **FluentValidation**: Biblioteca para criação de validações complexas de forma fluente e intuitiva.
-- **Swashbuckle.AspNetCore**: Implementação do Swagger para APIs ASP.NET Core, gerando documentação interativa da API.
+### Validação e Documentação de API
+- **FluentValidation**: Framework para a implementação de validações complexas.
+- **Swashbuckle.AspNetCore**: Pacote que integra o Swagger para geração de documentação de APIs ASP.NET Core.
+
+### Computação em Nuvem e Serviços
+- **Azure Functions**: Serviço de computação sem servidor da Azure, usado para executar trechos de código em resposta a eventos.
 
 ## Arquitetura e Design Patterns
 
 ### Arquitetura
-- **DDD (Domain-Driven Design)**: Padrão de design que orienta a estrutura e o design do código em torno do modelo de negócios do domínio.
-- **Microservices**: A arquitetura suporta a construção de um conjunto de microserviços menores e independentes, permitindo a distribuição e escalabilidade do sistema.
+- **Clean Architecture**: Estrutura de projeto que separa claramente as preocupações em camadas, promovendo a independência entre a lógica de negócios e a interface do usuário ou o armazenamento de dados.
 
 ### Design Patterns
-- **Repository Pattern**: Abstrai a camada de acesso a dados, proporcionando uma separação mais clara entre a lógica de negócios e o acesso ao banco de dados.
-- **Unit of Work**: Mantém uma lista de alterações a serem aplicadas no banco de dados numa única transação, promovendo a consistência.
-
-## Conclusão
-Este projeto foi construído com um conjunto de tecnologias atuais e padrões de projeto que garantem a criação de um sistema eficaz e seguro para a gestão de aluguel de motos, priorizando boas práticas e uma arquitetura sólida e escalável.
+- **Repository Pattern**: Proporciona uma camada de abstração sobre o acesso a dados, separando a lógica de negócios da lógica de acesso a dados.
+- **Unit of Work**: Agrupa as operações de acesso a dados em transações atômicas, para garantir a consistência dos dados.
