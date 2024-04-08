@@ -1,7 +1,3 @@
-Vou descrever um exemplo de documentação em português para os esquemas de banco de dados que você mencionou, com foco em `auth` e `core`. Lembre-se, esta é uma representação genérica, e você deverá ajustar os detalhes de acordo com a lógica e as regras específicas do seu projeto.
-
----
-
 # Wiki do Banco de Dados
 
 ## Esquema `auth`
