@@ -1,8 +1,3 @@
-# Home - Documentação do Projeto MotoRental
-
-## Visão Geral
-O MotoRental é uma plataforma avançada de aluguel de motos, projetada com uma abordagem de arquitetura limpa e funcionalidades que permitem aos administradores gerir com eficiência e aos entregadores gerenciar suas locações.
-
 ## Tecnologias Utilizadas
 
 ### Plataforma e Frameworks
